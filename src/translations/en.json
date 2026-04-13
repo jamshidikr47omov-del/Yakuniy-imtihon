@@ -1,0 +1,194 @@
+{
+    "header": {
+        "about": "About",
+        "skills": "Skills",
+        "projects": "Projects",
+        "experience": "Experience",
+        "contact": "Contact",
+        "hireMe": "Hire Me"
+    },
+    "hero": {
+        "hello": "Hello, I'm",
+        "frontend": "Frontend",
+        "roles": [
+            "Frontend Developer",
+            "React Specialist",
+            "UI/UX Enthusiast",
+            "Web Craftsman"
+        ],
+        "description": "I build interactive and responsive web experiences that leave a lasting impression.",
+        "viewWork": "View My Work",
+        "contactMe": "Contact Me",
+        "followMe": "Follow me:",
+        "stats": {
+            "experience": "Years Experience",
+            "projects": "Projects Done",
+            "clients": "Happy Clients"
+        },
+        "scrollDown": "Scroll down"
+    },
+    "about": {
+        "badge": "Who I Am",
+        "titlePrefix": "About ",
+        "titleSuffix": "Me",
+        "description1": "I'm a passionate Frontend Developer with a knack for creating beautiful, functional, and user-friendly web experiences. With expertise in modern web technologies, I transform ideas into reality.",
+        "description2": "My journey in web development started with a curiosity for how things work on the web, evolving into a career where I solve problems and create amazing products every day.",
+        "description3": "When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or learning about the latest design trends.",
+        "downloadCv": "Download CV",
+        "features": {
+            "cleanCode": {
+                "title": "Clean Code",
+                "description": "Writing maintainable and scalable code"
+            },
+            "uiux": {
+                "title": "UI/UX Focus",
+                "description": "Pixel-perfect designs with attention to detail"
+            },
+            "performance": {
+                "title": "Performance",
+                "description": "Optimized and fast web applications"
+            },
+            "collaboration": {
+                "title": "Collaboration",
+                "description": "Team player with strong communication"
+            }
+        },
+        "techStack": "Tech Stack"
+    },
+    "skills": {
+        "badge": "What I Do",
+        "titlePrefix": "Skills & ",
+        "titleSuffix": "Expertise",
+        "items": {
+            "responsive": {
+                "title": "Responsive Design",
+                "description": "Mobile-first approach for all devices"
+            },
+            "cleanCode": {
+                "title": "Clean Code",
+                "description": "Maintainable and scalable solutions"
+            },
+            "ui": {
+                "title": "UI Integration",
+                "description": "Pixel-perfect Figma to code"
+            },
+            "browser": {
+                "title": "Cross-Browser",
+                "description": "Compatible across all browsers"
+            },
+            "git": {
+                "title": "Version Control",
+                "description": "Git workflow & collaboration"
+            },
+            "team": {
+                "title": "Team Work",
+                "description": "Agile methodologies & communication"
+            }
+        },
+        "proficiency": "Technical Proficiency",
+        "proficiencyDesc": "Based on project experience"
+    },
+    "projects": {
+        "badge": "My Work",
+        "titlePrefix": "Featured",
+        "titleSuffix": "Projects",
+        "description": "Handcrafted experiences — each project tells its own story.",
+        "featured": "Featured",
+        "liveDemo": "Live Demo",
+        "github": "GitHub",
+        "viewMore": "Want to see more of my work?",
+        "viewAll": "View All Projects on GitHub",
+        "items": {
+            "p1": {
+                "title": "E-Shopping Platform",
+                "desc": "A modern online shopping platform with cart, checkout, and payment integration. Business-level app built with Next.js and Tailwind CSS."
+            },
+            "p2": {
+                "title": "Analytics Dashboard",
+                "desc": "Real-time analytics dashboard with interactive charts and data visualization for business insights."
+            },
+            "p3": {
+                "title": "Mobile Banking App",
+                "desc": "Sleek mobile banking interface with seamless transactions, account management, and financial tracking."
+            },
+            "p4": {
+                "title": "Web Application Suite",
+                "desc": "Comprehensive web application with authentication, user management, and admin panel features."
+            }
+        }
+    },
+    "experience": {
+        "badge": "My Journey",
+        "titlePrefix": "Experience & ",
+        "titleSuffix": "Education",
+        "certifications": "Certifications & ",
+        "awards": "Awards",
+        "badgeExp": "Years Exp.",
+        "items": {
+            "job1": {
+                "year": "2023 — Present",
+                "title": "Senior Frontend Developer",
+                "company": "Tech Solutions Inc.",
+                "desc": "Leading frontend development for enterprise applications. Mentoring junior developers and implementing best practices."
+            },
+            "job2": {
+                "year": "2021 — 2023",
+                "title": "Frontend Developer",
+                "company": "Digital Agency Inc.",
+                "desc": "Developed responsive web applications for various clients. Specialized in React and modern CSS frameworks."
+            },
+            "job3": {
+                "year": "2019 — 2021",
+                "title": "Junior Frontend Developer",
+                "company": "Startup Hub",
+                "desc": "Started career building UI components and learning industry best practices. Contributed to multiple successful projects."
+            },
+            "edu": {
+                "year": "2017 — 2021",
+                "title": "Bachelor's in Computer Science",
+                "company": "University of Technology",
+                "desc": "Focused on software engineering, web technologies, and user interface design. Graduated with honors."
+            }
+        },
+        "certs": {
+            "c1": "React Advanced",
+            "c2": "JavaScript Expert",
+            "c3": "Best UI Award"
+        }
+    },
+    "contact": {
+        "badge": "Get In Touch",
+        "titlePrefix": "Let's ",
+        "titleSuffix": "Connect",
+        "description": "Have a project in mind? Let's build something great together! 🚀",
+        "form": {
+            "title": "Send a Message",
+            "name": "Full Name",
+            "email": "Email Address",
+            "subject": "Subject",
+            "message": "Message",
+            "placeholderName": "Jamshidbek",
+            "placeholderEmail": "jamshid@example.com",
+            "placeholderSubject": "Project Collaboration",
+            "placeholderMessage": "Tell me about your project or idea...",
+            "send": "Send Message",
+            "sending": "Sending...",
+            "success": "Message sent successfully! I'll get back to you soon. ✨",
+            "error": "Something went wrong. Please try again."
+        },
+        "info": {
+            "title": "Contact Info",
+            "email": "Email",
+            "phone": "Phone",
+            "location": "Location",
+            "connect": "Connect With Me",
+            "available": "Available Now",
+            "freelance": "Open for Freelance",
+            "freelanceDesc": "Ready for new projects and exciting collaborations!"
+        }
+    },
+    "footer": {
+        "builtWith": "Built with",
+        "using": "using"
+    }
+}

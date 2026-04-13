@@ -1,0 +1,194 @@
+{
+    "header": {
+        "about": "Haqimda",
+        "skills": "Ko'nikmalar",
+        "projects": "Loyihalar",
+        "experience": "Tajriba",
+        "contact": "Aloqa",
+        "hireMe": "Ishga yollash"
+    },
+    "hero": {
+        "hello": "Salom, men",
+        "frontend": "Frontend",
+        "roles": [
+            "Frontend Dasturchi",
+            "React Mutaxassisi",
+            "UI/UX Ishqibozi",
+            "Veb Ustasi"
+        ],
+        "description": "Men unutilmas taassurot qoldiradigan interaktiv va moslashuvchan veb-tajribalarni yarataman.",
+        "viewWork": "Ishlarimni ko'rish",
+        "contactMe": "Men bilan bog'lanish",
+        "followMe": "Meni kuzatib boring:",
+        "stats": {
+            "experience": "Yillik tajriba",
+            "projects": "Bajarilgan loyihalar",
+            "clients": "Mamnun mijozlar"
+        },
+        "scrollDown": "Pastga tushish"
+    },
+    "about": {
+        "badge": "Men kimman",
+        "titlePrefix": "Men haqimda",
+        "titleSuffix": "",
+        "description1": "Men chiroyli, funktsional va foydalanuvchilar uchun qulay veb-tajribalarni yaratishga ishtiyoqi baland Frontend dasturchiman. Zamonaviy veb-texnologiyalar bo'yicha tajribam bilan g'oyalarni haqiqatga aylantiraman.",
+        "description2": "Veb-ishlab chiqishdagi sayohatim vebda hamma narsa qanday ishlashiga qiziqishdan boshlangan va har kuni muammolarni hal qiladigan va ajoyib mahsulotlar yaratadigan martabaga aylandi.",
+        "description3": "Kod yozmagan paytlarimda yangi texnologiyalarni o'rganish, open-source loyihalarga hissa qo'shish yoki so'nggi dizayn trendlarini o'rganish bilan band bo'laman.",
+        "downloadCv": "CVni yuklab olish",
+        "features": {
+            "cleanCode": {
+                "title": "Toza Kod",
+                "description": "Xizmat ko'rsatish oson va kengayadigan kod yozish"
+            },
+            "uiux": {
+                "title": "UI/UX Fokus",
+                "description": "Tafsilotlarga e'tibor berilgan mukammal dizaynlar"
+            },
+            "performance": {
+                "title": "Samaradorlik",
+                "description": "Optimallashtirilgan va tezkor veb-ilovalar"
+            },
+            "collaboration": {
+                "title": "Hamkorlik",
+                "description": "Kuchli muloqot qobiliyatiga ega jamoa o'yinchisi"
+            }
+        },
+        "techStack": "Texnologiyalar"
+    },
+    "skills": {
+        "badge": "Nima qila olaman",
+        "titlePrefix": "Ko'nikmalar va ",
+        "titleSuffix": "Tajriba",
+        "items": {
+            "responsive": {
+                "title": "Moslashuvchan Dizayn",
+                "description": "Barcha qurilmalar uchun Mobile-first yondashuvi"
+            },
+            "cleanCode": {
+                "title": "Toza Kod",
+                "description": "Xizmat ko'rsatish oson va kengayadigan yechimlar"
+            },
+            "ui": {
+                "title": "UI Integratsiya",
+                "description": "Figmadan kodga o'tkazish"
+            },
+            "browser": {
+                "title": "Brauzerlararo moslik",
+                "description": "Barcha brauzerlarda bir xil ishlash"
+            },
+            "git": {
+                "title": "Versiya nazorati",
+                "description": "Git bilan ishlash va hamkorlik"
+            },
+            "team": {
+                "title": "Jamoaviy ish",
+                "description": "Agile metodologiyalari va muloqot"
+            }
+        },
+        "proficiency": "Texnik mahorat",
+        "proficiencyDesc": "Loyiha tajribasiga asoslangan"
+    },
+    "projects": {
+        "badge": "Mening ishlarim",
+        "titlePrefix": "Tanlangan ",
+        "titleSuffix": "Loyihalar",
+        "description": "Ehtiyotkorlik bilan yaratilgan tajribalar — har bir loyihaning o'z tarixi bor.",
+        "featured": "Tanlangan",
+        "liveDemo": "Jonli demo",
+        "github": "GitHub",
+        "viewMore": "Ko'proq ishlarimni ko'rishni xohlaysizmi?",
+        "viewAll": "Barcha loyihalarni GitHubda ko'rish",
+        "items": {
+            "p1": {
+                "title": "E-Shopping Platformasi",
+                "desc": "Savat, to'lov va to'lov integratsiyasiga ega zamonaviy onlayn xarid platformasi. Next.js va Tailwind CSS bilan qurilgan biznes darajasidagi ilova."
+            },
+            "p2": {
+                "title": "Tahlil Paneli",
+                "desc": "Biznes tahlillari uchun interaktiv grafikalar va ma'lumotlar vizualizatsiyasiga ega real vaqtdagi tahlil paneli."
+            },
+            "p3": {
+                "title": "Mobil Bank Ilovasi",
+                "desc": "Tranzaksiyalar, hisobni boshqarish va moliyaviy kuzatuvga ega zamonaviy mobil bank interfeysi."
+            },
+            "p4": {
+                "title": "Veb Ilovalar To'plami",
+                "desc": "Autentifikatsiya, foydalanuvchilarni boshqarish va admin paneli funksiyalariga ega keng qamrovli veb-ilova."
+            }
+        }
+    },
+    "experience": {
+        "badge": "Mening yo'lim",
+        "titlePrefix": "Tajriba va ",
+        "titleSuffix": "Ta'lim",
+        "certifications": "Sertifikatlar va ",
+        "awards": "Mukofotlar",
+        "badgeExp": "Yillik Tajriba",
+        "items": {
+            "job1": {
+                "year": "2023 — Hozirgacha",
+                "title": "Senior Frontend Dasturchi",
+                "company": "Tech Solutions Inc.",
+                "desc": "Korxona ilovalari uchun frontend ishlab chiqishga rahbarlik qilish. Junior dasturchilarga ustozlik qilish va eng yaxshi amaliyotlarni joriy etish."
+            },
+            "job2": {
+                "year": "2021 — 2023",
+                "title": "Frontend Dasturchi",
+                "company": "Digital Agency Inc.",
+                "desc": "Turli mijozlar uchun moslashuvchan veb-ilovalarni ishlab chiqish. React va zamonaviy CSS freymvorklariga ixtisoslashgan."
+            },
+            "job3": {
+                "year": "2019 — 2021",
+                "title": "Junior Frontend Dasturchi",
+                "company": "Startup Hub",
+                "desc": "Karyerani UI komponentlarini yaratish va sanoat standartlarini o'rganishdan boshlaganman. Bir nechta muvaffaqiyatli loyihalarga hissa qo'shganman."
+            },
+            "edu": {
+                "year": "2017 — 2021",
+                "title": "Kompyuter fanlari bakalavri",
+                "company": "Texnologiya Universiteti",
+                "desc": "Dasturiy muhandislik, veb-texnologiyalar va foydalanuvchi interfeysi dizayniga e'tibor qaratilgan. Imtiyozli diplom bilan tugatganman."
+            }
+        },
+        "certs": {
+            "c1": "React ilg'or daraja",
+            "c2": "JavaScript mutaxassisi",
+            "c3": "Eng yaxshi UI mukofoti"
+        }
+    },
+    "contact": {
+        "badge": "Bog'lanish",
+        "titlePrefix": "Keling, ",
+        "titleSuffix": "Bog'lanaylik",
+        "description": "Loyihangiz bormi? Keling, birga ajoyib narsa yarataylik! 🚀",
+        "form": {
+            "title": "Xabar yuborish",
+            "name": "To'liq ismingiz",
+            "email": "Email manzilingiz",
+            "subject": "Mavzu",
+            "message": "Xabar",
+            "placeholderName": "Jamshidbek",
+            "placeholderEmail": "jamshid@example.com",
+            "placeholderSubject": "Loyiha hamkorligi",
+            "placeholderMessage": "Loyihangiz yoki g'oyangiz haqida gapirib bering...",
+            "send": "Xabarni yuborish",
+            "sending": "Yuborilmoqda...",
+            "success": "Xabar muvaffaqiyatli yuborildi! Tez orada javob beraman. ✨",
+            "error": "Xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring."
+        },
+        "info": {
+            "title": "Aloqa ma'lumotlari",
+            "email": "Email",
+            "phone": "Telefon",
+            "location": "Manzil",
+            "connect": "Men bilan bog'laning",
+            "available": "Hozir band emas",
+            "freelance": "Frilans uchun ochiq",
+            "freelanceDesc": "Yangi loyihalar va qiziqarli hamkorliklar uchun tayyorman!"
+        }
+    },
+    "footer": {
+        "builtWith": "Yaratilgan:",
+        "using": "yordamida"
+    }
+}
