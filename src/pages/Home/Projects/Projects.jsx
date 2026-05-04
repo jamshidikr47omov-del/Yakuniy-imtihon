@@ -9,47 +9,43 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: t("projects.items.p1.title"),
-      description: t("projects.items.p1.desc"),
-      image:
-        "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=500&fit=crop",
-      tags: ["Next.js", "React", "Tailwind", "TypeScript"],
-      liveDemo: "https://demo.example.com",
-      github: "https://github.com/yourusername/ecommerce",
+      title: "DentaPro - Stomatologiya", // 1-loyiha
+      description: "Zamonaviy stomatologiya klinikasi uchun landing page. To'liq responsiv va toza dizayn.",
+      image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80",
+      tags: ["React", "Tailwind", "UI/UX"],
+      liveDemo: "https://stately-cocada-703c2c.netlify.app/",
+      github: "https://github.com/iminboyevmuhhidin-spec",
       featured: true,
     },
     {
       id: 2,
-      title: t("projects.items.p2.title"),
-      description: t("projects.items.p2.desc"),
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop",
-      tags: ["React", "Recharts", "REST API"],
-      liveDemo: "https://demo.example.com",
-      github: "https://github.com/yourusername/analytics",
-      featured: false,
+      title: "Gourmet Restaurant", // 2-loyiha
+      description: "Restoran uchun onlayn menyu va bron qilish tizimiga ega bo'lgan interaktiv veb-sayt.",
+      image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80",
+      tags: ["React", "JavaScript", "CSS"],
+      liveDemo: "https://stately-cocada-703c2c.netlify.app/", // Bu yerga restoran linkini qo'ysangiz ham bo'ladi
+      github: "https://github.com/iminboyevmuhhidin-spec",
+      featured: true,
     },
     {
       id: 3,
-      title: t("projects.items.p3.title"),
-      description: t("projects.items.p3.desc"),
-      image:
-        "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=500&fit=crop",
-      tags: ["React Native", "UI/UX", "Mobile"],
-      liveDemo: "https://demo.example.com",
-      github: "https://github.com/yourusername/banking",
+      title: "Mini Bozor - E-commerce", // 3-loyiha
+      description: "Mahsulotlar katalogi va savatcha tizimi bilan jihozlangan kichik hajmdagi internet do'kon.",
+      image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=800&q=80",
+      tags: ["React", "State Management", "API"],
+      liveDemo: "https://glittery-tulumba-73a9a4.netlify.app/",
+      github: "https://github.com/iminboyevmuhhidin-spec",
       featured: false,
     },
     {
       id: 4,
-      title: t("projects.items.p4.title"),
-      description: t("projects.items.p4.desc"),
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop",
+      title: t("projects.items.p4.title"), // Eskilaridan birini qoldirdim
+      description: t("projects.items.p4.description"),
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
       tags: ["React", "Node.js", "MongoDB"],
       liveDemo: "https://demo.example.com",
-      github: "https://github.com/yourusername/webapp",
-      featured: true,
+      github: "https://github.com/iminboyevmuhhidin-spec",
+      featured: false,
     },
   ];
 
